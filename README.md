@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About Me
 
-I'm an Electronics Engineer driven by a genuine curiosity for how technology can shape the world in meaningful ways. I enjoy diving into new ideas, exploring emerging innovations, and finding practical ways to turn concepts into impact. I'm always looking for opportunities to grow — both personally and professionally — and I value continuous learning as a core part of that journey.
+I'm an Electronics Engineer driven by a genuine curiosity for how technology can shape the world in meaningful ways. I enjoy diving into new ideas, exploring emerging innovations, and finding practical ways to turn concepts into impact. I'm always looking for opportunities to grow, both personally and professionally, and I value continuous learning as a core part of that journey.
 
 Whether tackling new challenges or staying up to date with the latest in tech, I'm motivated by the chance to contribute, evolve, and be part of something that makes a difference.
 
@@ -56,6 +56,15 @@ Strong foundations in digital design, FPGAs, Signal Processing, and electronic s
 ---
 
 ## 💼 Experience
+
+<details>
+<summary><b>🧠 Neurashield Technology — Hardware & Firmware Engineer (Technical Founder's Associate)</b> &nbsp;|&nbsp; <I>Sep 2026 – Present</i> &nbsp;|&nbsp; 📍 <I>Florence, Italy</i></summary>
+<br>
+
+- Develop hardware and firmware for a battery-powered, wirelessly connected IoT sensing device, from schematic and PCB design to embedded code
+- Help the CEO with calls and management of operations
+
+</details>
 
 <details>
 <summary><b>🔬 King Abdullah University of Science and Technology — Visiting Student Research Program</b> &nbsp;|&nbsp; <i>Mar 2026 – Jun 2026</i> &nbsp;|&nbsp; 📍 <i>Thuwal, Saudi Arabia</i></summary>
@@ -112,7 +121,6 @@ Strong foundations in digital design, FPGAs, Signal Processing, and electronic s
 | Project | Description | Tech |
 |---------|-------------|------|
 | [🖨️ Marlin FW — FlyingBear Ghost 4S](https://github.com/louisflack/Marlin_FW_FlyingBearGhost4S_Amaz3D) | Custom 3D printer firmware based on Marlin | `C` `Firmware` `3D Printing` |
-| [⚡ 1D Convolution HW Accelerator](https://github.com/louisflack/1D-Convolution_HW_Accelerator_CROC_SoC) | Custom 1D AI accelerator integrated in the CROC open-source SoC | `VHDL` `Verilog` `FPGA` `AI` |
 | [🏎️ Dashboard PCB — Squadra Corse](https://github.com/louisflack/Dashboard_PCB_x_SquadraCorsePoliTo) | Dashboard PCB for Formula Student car, 2025 season | `Altium` `PCB` `Embedded` |
 | [🔌 PSU USB PCB — Squadra Corse](https://github.com/louisflack/PSU_USB_PCB_x_SquadraCorsePoliTo) | Power Supply Unit PCB for Formula Student car, 2025 season | `Altium` `PCB` |
 | [🕹️ Steering Board PCB — Squadra Corse](https://github.com/louisflack/Steering_Board_PCB_x_SquadraCorsePoliTo) | Steering board for Formula Student car, 2026 season | `Altium` `PCB` `Embedded` |
