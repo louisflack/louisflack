@@ -32,7 +32,7 @@ Whether tackling new challenges or staying up to date with the latest in tech, I
 
 `Electronics Engineering`
 
-*Expected 2026*
+*Graduated 2026*
 
 Specialization in Electronics Systems. Master thesis conducted at KAUST on Quantum Dot Lasers for photonic circuit applications. Active in Formula Student and Solar Vehicle extracurricular projects throughout the degree.
 
