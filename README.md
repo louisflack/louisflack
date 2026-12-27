@@ -104,7 +104,7 @@ Strong foundations in digital design, FPGAs, Signal Processing, and electronic s
 </details>
 
 <details>
-<summary><b>🚀 ELSE SRL — Chief Executive Officer</b> &nbsp;|&nbsp; <i>Mar 2023 – May 2024</i> &nbsp;|&nbsp; 📍 <i>Turin, Italy</i></summary>
+<summary><b>🚀 ELSE — Chief Executive Officer</b> &nbsp;|&nbsp; <i>Mar 2023 – May 2024</i> &nbsp;|&nbsp; 📍 <i>Turin, Italy</i></summary>
 <br>
 
 - Led an **innovative Smart Home startup** aiming to revolutionize the domestic environment
