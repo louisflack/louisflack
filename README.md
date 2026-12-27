@@ -76,7 +76,7 @@ Strong foundations in digital design, FPGAs, Signal Processing, and electronic s
 </details>
 
 <details>
-<summary><b>🏎️ Squadra Corse PoliTo — Head of Hardware Division</b> &nbsp;|&nbsp; <i>Sep 2025 – Mar 2026</i> &nbsp;|&nbsp; 📍 <i>Turin, Italy</i></summary>
+<summary><b>🏎️ Squadra Corse PoliTo — Head of Hardware Division</b> &nbsp;|&nbsp; <I>Aug 2025 – Mar 2026</i> &nbsp;|&nbsp; 📍 <i>Turin, Italy</i></summary>
 <br>
 
 - Responsible for the **design and production process of all PCBs** that make up the Formula Student car
